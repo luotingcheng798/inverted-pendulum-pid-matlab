@@ -1,0 +1,15 @@
+*.asv
+*.m~
+*.autosave
+slprj/
+*.mp4
+*.avi
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.SLDASM
+*.SLDPRT
+*.SLDDRW
+.DS_Store
+Thumbs.db

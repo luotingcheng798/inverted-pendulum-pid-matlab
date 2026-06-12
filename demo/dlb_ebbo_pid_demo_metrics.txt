@@ -1,0 +1,8 @@
+GUI smoke test: true
+Poster: demo/dlb_ebbo_pid_demo_poster.png
+ITAE_theta: 0.039350
+ITAE_x: 0.261971
+Settling_theta: 1.850 s
+ControlEnergy: 387.955357
+MaxPos: 0.344562 m
+MaxControl: 106.086000
